@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Integritetspolicy — Öppna Förskolan</title>
+  <style>
+    :root { color-scheme: light; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.55; max-width: 42rem; margin: 0 auto; padding: 1.25rem 1.5rem 3rem; color: #1e293b; background: #f8fafc; }
+    h1 { font-size: 1.5rem; margin-bottom: 0.25rem; letter-spacing: -0.02em; }
+    .meta { color: #64748b; font-size: 0.875rem; margin-bottom: 1.75rem; }
+    h2 { font-size: 1.1rem; margin: 1.5rem 0 0.5rem; }
+    p, li { font-size: 0.95rem; margin: 0.5rem 0; }
+    ul { padding-left: 1.25rem; }
+    a { color: #be123c; }
+    .box { background: #fff; border: 1px solid #e2e8f0; border-radius: 0.75rem; padding: 1rem 1.1rem; margin: 1rem 0; }
+  </style>
+</head>
+<body>
+  <h1>Integritetspolicy för Öppna Förskolan</h1>
+  <p class="meta">Senast uppdaterad: 2026-05-03 · Appen hjälper föräldrar att hitta öppna förskolor i Sverige.</p>
+
+  <div class="box">
+    <p><strong>Personuppgiftsansvarig:</strong> Christian Arby (enskild utvecklare av appen Öppna Förskolan).</p>
+    <p><strong>Kontakt:</strong> använd de kontaktuppgifter som visas för appens utgivare i <strong>Google Play</strong> respektive <strong>Apple App Store</strong> (samma som i butikslistningen). Vid frågor som rör tips om förskola kan du även lämna e-post i tipsformuläret om du vill bli kontaktad där.</p>
+  </div>
+
+  <h2>1. Vilka uppgifter samlas in?</h2>
+  <p>Appen är utformad för att visa offentligt tillgänglig information om öppna förskolor (t.ex. namn, adress, öppettider). Utöver det kan följande förekomma:</p>
+  <ul>
+    <li><strong>Plats (valfritt):</strong> Om du aktiverar platsåtkomst används enhetsplats <strong>endast på enheten</strong> för att sortera eller visa avstånd till förskolor. Plats skickas <strong>inte</strong> till våra servrar för denna funktion.</li>
+    <li><strong>Tips om förskola (valfritt):</strong> Om du fyller i formuläret «Tipsa om förskola» skickas de uppgifter du anger (t.ex. namn, adress, ort, telefon, webbplats, beskrivning, öppettiderstext och valfri e-postadress) till en databas hos <strong>Supabase</strong> (molntjänst inom EU/EES eller med motsvarande skydd enligt leverantörens villkor) för att vi ska kunna granska och eventuellt lägga till förskolan i appen.</li>
+    <li><strong>Inloggning i appen:</strong> Appen använder Supabase-klient med lagring av sessionsrelaterad data i enhetens säkra lagring (<strong>AsyncStorage</strong>) i den utsträckning det behövs för tekniken. Appen riktar sig till allmänheten och kräver normalt <strong>inte</strong> att du skapar konto för att läsa information om förskolor.</li>
+    <li><strong>Karta:</strong> Kartfunktion kan ladda kartmaterial från <strong>Google</strong> (eller annan kartleverantör som används av kartkomponenten). Då kan enhetens IP-adress och tekniska uppgifter behandlas enligt leverantörens integritetspolicy.</li>
+    <li><strong>Frivillig gåva (Swish):</strong> Om du väljer att swisha öppnas <strong>Swish-appen</strong> (eller motsvarande) hos din bank. Själva betalningen hanteras där; appen lagrar inte ditt kontonummer i samband med Swish.</li>
+    <li><strong>Lokala inställningar:</strong> Appen kan spara enklare inställningar lokalt på enheten (t.ex. om en informationsruta om gåvor ska döljas en tid).</li>
+  </ul>
+
+  <h2>2. Rättslig grund (GDPR)</h2>
+  <ul>
+    <li><strong>Berättigat intresse</strong> för att visa och förbättra information om öppna förskolor som är av allmänt intresse för användare.</li>
+    <li><strong>Avtal / samtycke där det behövs</strong>, t.ex. när du aktivt skickar in ett tips eller godkänner platsåtkomst.</li>
+  </ul>
+
+  <h2>3. Lagring och gallring</h2>
+  <p>Tips som skickas in lagras så länge det behövs för att granska, återanvända i appens register och förebygga missbruk. Felaktiga eller irrelevanta uppgifter kan raderas. Uppgifter i den allmänna förskoledatabasen uppdateras över tid.</p>
+
+  <h2>4. Delning till andra mottagare</h2>
+  <p>Vi använder leverantörer som behandlar uppgifter å våra vägnar (framför allt <strong>Supabase</strong> för lagring av tips och visning av förskoledata, samt <strong>Expo</strong>/<strong>Apple</strong>/<strong>Google</strong> för distribution och drift av appen). Dessa får endast ta del av uppgifter i den omfattning som krävs för tjänsten.</p>
+
+  <h2>5. Dina rättigheter</h2>
+  <p>Enligt GDPR har du rätt till registerutdrag, rättelse, begränsning av behandling, invändning och i förekommande fall radering — kontakta oss via kontaktuppgifterna i butiken eller enligt ovan. Du har också rätt att lämna klagomål till <strong>Integritetsskyddsmyndigheten (IMY)</strong>.</p>
+
+  <h2>6. Barn</h2>
+  <p>Appen vänder sig till vuxna (föräldrar och vårdnadshavare). Den är inte avsedd att samla in uppgifter direkt från barn.</p>
+
+  <h2>7. Ändringar</h2>
+  <p>Vi kan uppdatera denna policy när appen eller lagstiftningen ändras. Datum «Senast uppdaterad» högst upp ändras då.</p>
+
+  <!-- Publicera med HTTPS (t.ex. GitHub Pages, Netlify, Cloudflare). Klistra in den publika URL:en i Play Console under Integritetspolicy. -->
+</body>
+</html>
